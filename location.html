@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Location & Contact | Prixair Mall</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#E31E24',
+            secondary: '#1A2C5B',
+            surface: '#FFFFFF',
+            background: '#F8F9FA',
+            'text-primary': '#111111',
+            'text-secondary': '#555555',
+            border: '#E5E7EB',
+            gold: '#D4A843',
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          borderRadius: { '2xl': '1rem', '3xl': '1.5rem' },
+          boxShadow: {
+            'card': '0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06)',
+            'card-hover': '0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02)',
+            'glow': '0 0 20px rgba(227, 30, 36, 0.3)',
+          },
+          animation: {
+            'pulse-dot': 'pulse-dot 2s infinite',
+          },
+          keyframes: {
+            'pulse-dot': {
+              '0%, 100%': { transform: 'scale(1)', opacity: 1 },
+              '50%': { transform: 'scale(1.2)', opacity: 0.7 },
+            },
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-text-primary font-sans antialiased">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Home</a>
+          <a href="services.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Services</a>
+          <a href="location.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-0.5">Location</a>
+          <a href="contact.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Contact</a>
+        </div>
+        <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors">
+          <span class="material-symbols-outlined">call</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-24 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-12">
+      <h1 class="text-3xl sm:text-4xl font-bold text-secondary">Visit Us</h1>
+      <p class="text-lg text-text-secondary mt-2">Always open. Always ready. Find your way to Minna's premier 24/7 destination.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Map (spans 2 cols) -->
+      <div class="lg:col-span-2 rounded-2xl overflow-hidden shadow-card border border-border h-[400px]">
+        <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCfY8woUh-JRAZtlA_QsVdKqr-iHPf5J8qLO6fy9ejs6-oD4xFX0QPrrvFqRHkCE5M3lC0CnsbuYOSeG1thiQFAiwg11IMIibEh4W-fsDMV26UC6onbjZu6k1TeD6zxuQvy8-QHDszWQq4UHdHdkmgHhX7OTePPDGcBP-RZ1Yx2j6oZyvDiJNHRrdDa0-XqydfSEsOgtvCNbOkzWiIA3HLcEA5qFGL1YshTyoDuJiz5_x1e8GrX1jxRQ_q_PMmHwf73PRE3oLSzzOO" alt="Map" />
+      </div>
+
+      <!-- Clock card -->
+      <div class="bg-primary rounded-2xl p-8 text-white flex flex-col justify-center items-center text-center shadow-glow">
+        <div class="flex items-center gap-2 bg-white/20 px-4 py-1.5 rounded-full text-sm font-semibold mb-6 animate-pulse-dot">
+          <span class="w-2.5 h-2.5 rounded-full bg-white"></span> Always Open
+        </div>
+        <h2 class="text-2xl font-bold mb-2">OPEN 24 HOURS</h2>
+        <p class="text-white/80 mb-8">Every day of the year</p>
+        <div class="bg-white/10 backdrop-blur-sm rounded-xl px-6 py-4 w-full">
+          <div class="text-4xl font-mono font-bold tracking-tight" id="live-clock">--:--:--</div>
+          <div class="text-xs text-white/60 mt-1 uppercase tracking-widest">Local Time</div>
+        </div>
+      </div>
+
+      <!-- Address & Call Card -->
+      <div class="bg-secondary rounded-2xl p-8 text-white flex flex-col justify-between shadow-card">
+        <div class="space-y-6">
+          <div>
+            <div class="text-gold text-sm font-semibold uppercase tracking-wider mb-1">Address</div>
+            <p class="text-lg font-medium leading-relaxed">T. Gudan Wada South,<br/>Minna, 920101,<br/>Niger State.</p>
+          </div>
+          <div>
+            <div class="text-gold text-sm font-semibold uppercase tracking-wider mb-1">General Enquiries</div>
+            <p class="text-lg">0909 687 7777</p>
+          </div>
+        </div>
+        <button onclick="alert('Connecting to 0909 687 7777...')" class="mt-8 w-full bg-white text-secondary hover:bg-gray-100 font-semibold py-3 rounded-full flex items-center justify-center gap-2 transition-colors">
+          <span class="material-symbols-outlined">call</span> Call Now
+        </button>
+      </div>
+
+      <!-- Action buttons -->
+      <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <button class="flex items-center justify-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold py-4 px-6 rounded-full transition-colors">
+          <span class="material-symbols-outlined">directions</span> Get Directions
+        </button>
+        <button class="flex items-center justify-center gap-2 border-2 border-border text-text-secondary hover:border-secondary hover:text-secondary font-semibold py-4 px-6 rounded-full transition-colors">
+          <span class="material-symbols-outlined">share</span> Share this page
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-secondary text-white/70 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <div class="text-2xl font-bold text-white/50 mb-2">Prixair Mall</div>
+        <p class="text-sm">© 2024 Prixair Mall. T. Gudan Wada South, Minna, 920101, Niger. 0909 687 7777</p>
+      </div>
+      <div class="flex gap-6 text-sm">
+        <a href="#" class="hover:text-white transition-colors">Instagram @prixairminna</a>
+        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function updateClock() {
+      const el = document.getElementById('live-clock');
+      if (el) {
+        const now = new Date();
+        el.textContent = now.toLocaleTimeString('en-US', { hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      }
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+</body>
+</html>

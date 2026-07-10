@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Prixair Mall</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#E31E24',
+            'primary-dark': '#B01018',
+            secondary: '#1A2C5B',
+            surface: '#FFFFFF',
+            background: '#F8F9FA',
+            'text-primary': '#111111',
+            'text-secondary': '#555555',
+            border: '#E5E7EB',
+            gold: '#D4A843',
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          borderRadius: { '2xl': '1rem', '3xl': '1.5rem' },
+          boxShadow: {
+            'card': '0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06)',
+            'card-hover': '0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02)',
+            'glow': '0 0 20px rgba(227, 30, 36, 0.3)',
+          },
+          animation: {
+            'slide-down': 'slideDown 0.4s ease-out',
+          },
+          keyframes: {
+            slideDown: {
+              from: { opacity: 0, transform: 'translateY(-10px)' },
+              to: { opacity: 1, transform: 'translateY(0)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-text-primary font-sans antialiased">
+
+  <!-- Navbar (identical to index but with active state) -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Home</a>
+          <a href="services.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-0.5">Services</a>
+          <a href="location.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Location</a>
+          <a href="contact.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Contact</a>
+        </div>
+        <div class="flex items-center gap-3">
+          <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors">
+            <span class="material-symbols-outlined">call</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative pt-20 pb-16 bg-secondary overflow-hidden">
+    <div class="absolute inset-0 opacity-30 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCilQcZGa5EE1QxAZCTCFV9kBh5vtsg-IGsanBZqQWBvGwLBe66eHH_MgGh_TlCwg8_u6RlBZc3CgUHBqJSbGZXp0szTMWKL153C2kfGXaJ9V9WT30mN2Z2i5Kb9Q7MWYL8gwfjhIxN1LF0xLFKU1SBaMRx6XJNhaSm73Q_GoXoMElmfLqmYH_05bjr8OvEVZ3CM2q3qvLjPLFjPlZ4fSs4_2sWJc0O2ivVAEsl4WIy62suYfmQzUVFslQ32IsL71M9mUcrQkeE5hei');"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl sm:text-5xl font-bold text-white mb-4">Our Full Range of Services</h1>
+      <p class="text-lg text-gray-300 max-w-2xl mx-auto">Excellence that never sleeps. Explore the diverse premium offerings at Prixair Mall, designed for your convenience 24/7.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-32">
+
+    <!-- Each service: alternating layout, clean cards, great images -->
+    <!-- Supermarket -->
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
+        <img class="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3EJoj6DlndJkqVFp3aUl1ydyReRmJpXFQYiI42slDoTirsOjrlRRQ_a2KamYz2GfWL92TONK5NY7-fZZtuMiGdY8SNvIAF31vNh6h_x8H5FyvG0HPD33bfCnZbCATOpJmJzz9X2SXhxT2ztujRfuJ7VRMUEQ7Ka-LhLxVsNMGzE_ZVTVX4WV9Zp5_1Fc7Byy0rtxyZkQIhVTWd68wtB4dDJ9wH2_aXeQXWKVYJhuSdIAvuv97q3sZA1mXnDkhuHRNrLAm0aPJOqar" alt="Supermarket" />
+      </div>
+      <div class="w-full md:w-1/2 space-y-6">
+        <div class="flex items-center gap-2 text-primary">
+          <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          <span class="text-sm font-semibold uppercase tracking-wider">24/7 Open</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Premium Supermarket</h2>
+        <p class="text-lg text-text-secondary leading-relaxed">Stocked with the freshest local produce and premium international brands. Our supermarket is designed for the discerning shopper who values quality and variety above all else, ensuring your pantry is never empty, day or night.</p>
+        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">
+          Explore Groceries
+        </button>
+      </div>
+    </div>
+
+    <!-- Restaurant & Cafe (reverse) -->
+    <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+      <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
+        <img class="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZmT0eXlGiPRIroRF5jv5F1Wc9K92_ZrURoHrFRL7Z6uYHqFZeLcsaiEroRJIItkOuNh4ZDS6mnqu_qjSM0KTMfYRBdKZ7zk6Bd_NXoFOTyK_tAqm2HcA30Ur9XSGKkS_uBacwyiMw7oOvm1J5RWmX6u8T9Fe63K8YtLaN4oI4KfrrYbKWE3y-W1bXgPCZiGQthXw4VFkX7QJmBQjkGEcUOyCFWZzmtHJ4Fy3QQi_sfmZqJNYFHgjgMgLkeG34GBTt5gj-5-kp_eNR" alt="Restaurant" />
+      </div>
+      <div class="w-full md:w-1/2 space-y-6">
+        <div class="flex items-center gap-2 text-gold">
+          <span class="material-symbols-outlined">restaurant</span>
+          <span class="text-sm font-semibold uppercase tracking-wider">Fine Dining</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Aurora Cafe &amp; Bistro</h2>
+        <p class="text-lg text-text-secondary leading-relaxed">Experience culinary mastery in an atmosphere of refined luxury. Whether it's a quick artisan caffeine fix or a multi-course dinner, Aurora provides a 'Good Time' signature experience at any hour.</p>
+        <button class="inline-flex items-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">
+          View the Menu
+        </button>
+      </div>
+    </div>
+
+    <!-- Bakery & Shawarma -->
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
+        <img class="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsYM8ICGd1lR04HJHKn1VVzSiEUIj7QsbvxnVdgnc4zt-jTcoYFSGNVMRMJdAIbvAzBL1x9nxqowtKGlV6mODpIOfRnaxeT2zvMtaXrYusEVgNlkT-nzJ-YAaggG2S4F2XCjmO5EPrN580Y5CusIUrNH_MSphHZn7TxjPPBJFMIMmD-qt35dTtidG6wFsJa1I3zlTZDr0SAf2vaj3ValUkKtGdhMjJhg74y51rnalgGIt9wCbpJm65Gf0JUE3Ih2CmzDBCpTAhf6JL" alt="Bakery" />
+      </div>
+      <div class="w-full md:w-1/2 space-y-6">
+        <div class="flex items-center gap-2 text-primary">
+          <span class="material-symbols-outlined">bakery_dining</span>
+          <span class="text-sm font-semibold uppercase tracking-wider">Freshly Baked</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Bakery &amp; Quick Bites</h2>
+        <p class="text-lg text-text-secondary leading-relaxed">Satisfy your cravings with our legendary shawarmas and oven-fresh pastries. Our bakers work through the night to ensure that every bite is as warm and fresh as the morning sun.</p>
+        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">
+          Order Now
+        </button>
+      </div>
+    </div>
+
+    <!-- Laundry (reverse) -->
+    <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+      <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
+        <img class="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd-hLGtOq9EV3Np7CH6HjJK2b6Qvl_hFargscReGkYFRch3Hxbe4xaNVmwYeYihnxaK2YqAE0h4uWZIe7QtjigAiMUq-Il9a1Sq3s3yBYwSb4AULaSh_Fn8OzI6vhBrfdKKIYWk9OoOf6k6ztwTqvavEb36Vbk1-969_jp5gdFCCwd6YpdXbJcwPV34RwHYxF5AvthmE9bT-OsIGiKDiPRexT1vh36ZbnrLeEdPnmT0oO8xrwzaJP5zu0hltLpBuu9h3P3QcW-xB-D" alt="Laundry" />
+      </div>
+      <div class="w-full md:w-1/2 space-y-6">
+        <div class="flex items-center gap-2 text-secondary">
+          <span class="material-symbols-outlined">local_laundry_service</span>
+          <span class="text-sm font-semibold uppercase tracking-wider">Professional Care</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Laundry &amp; Cleaning</h2>
+        <p class="text-lg text-text-secondary leading-relaxed">We treat your wardrobe with the same care you do. Our professional cleaning services offer express turnarounds and specialized treatment for delicate fabrics, ensuring you always look your best.</p>
+        <button class="inline-flex items-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">
+          Service Rates
+        </button>
+      </div>
+    </div>
+
+    <!-- Home Facilities -->
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
+        <img class="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv_H1NOYYO73VBIKFQC9WTy3J-wdT_3m9hrpzOtYHYSGkZC8g10_oaoKDwC55b0bfmdIyE98J7_46989vwr-iA7cQv01gnJgA9t7ACNu5CF-s0KDyUs1yITqqfz-KNXcehoswc8qK3Ilc6daubOwxq_JH8LLHuPzfIBNNDRI57uTuadaFF2_hRl8uaam1KZzAGT5uEwQupLmthBtqIjbG7Uud5rXpcWL3PstldxSoVTTJKYCM_mU-gx5KfhGJl0YdYJ78U2RyXocoM" alt="Home" />
+      </div>
+      <div class="w-full md:w-1/2 space-y-6">
+        <div class="flex items-center gap-2 text-secondary">
+          <span class="material-symbols-outlined">home_repair_service</span>
+          <span class="text-sm font-semibold uppercase tracking-wider">Home Essentials</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Home &amp; Hardware</h2>
+        <p class="text-lg text-text-secondary leading-relaxed">From DIY enthusiasts to professional contractors, our hardware department provides top-tier tools and materials. Build your dream home with Prixair’s guaranteed quality.</p>
+        <button class="inline-flex items-center gap-2 bg-secondary hover:bg-secondary/90 text-white font-semibold px-6 py-3 rounded-full transition-colors">
+          Browse Hardware
+        </button>
+      </div>
+    </div>
+
+    <!-- Pharmaceuticals (reverse) -->
+    <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+      <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
+        <img class="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8Cq1-FdPpyoYM5cFz1v48nNQpQRRnjrdensSQZ9dvjmf7fUHNVUsS4r8xvZ77rKWC3bzwveSKxT37NQUsAtpSrFZt7A5060HgpMYuQEHcjEwUsDqKIq4hl3kQhGpelP6-1rV8vBsiBlMetJpfmqBRYpdZhjFNhnet5dkz6nVr59e5pLueVpOhAfYfUiXEifC9xgcz1TEqA7IzB7OdzjLDRYEIn74DKn8ZhJenqpcx3X8oW6tLKMbLZS8qIq8YSCudXPwu414lfAvH" alt="Pharmacy" />
+      </div>
+      <div class="w-full md:w-1/2 space-y-6">
+        <div class="flex items-center gap-2 text-primary">
+          <span class="material-symbols-outlined">medical_services</span>
+          <span class="text-sm font-semibold uppercase tracking-wider">Health &amp; Wellness</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-secondary">24/7 Pharmacy</h2>
+        <p class="text-lg text-text-secondary leading-relaxed">Reliability you can trust when it matters most. Our fully stocked pharmacy and professional consultants are available round-the-clock to provide medical supplies and expert health advice.</p>
+        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">
+          Find Medication
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-secondary text-white/70 py-12 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <div class="text-2xl font-bold text-white/50 mb-2">Prixair Mall</div>
+        <p class="text-sm">© 2024 Prixair Mall. T. Gudan Wada South, Minna, 920101, Niger. 0909 687 7777</p>
+      </div>
+      <div class="flex gap-6 text-sm">
+        <a href="#" class="hover:text-white transition-colors">Instagram @prixairminna</a>
+        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prixair Mall – Always Open</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#E31E24',
+            'primary-dark': '#B01018',
+            secondary: '#1A2C5B',
+            surface: '#FFFFFF',
+            background: '#F8F9FA',
+            'text-primary': '#111111',
+            'text-secondary': '#555555',
+            border: '#E5E7EB',
+            gold: '#D4A843',
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          borderRadius: { '2xl': '1rem', '3xl': '1.5rem' },
+          boxShadow: {
+            'card': '0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06)',
+            'card-hover': '0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02)',
+            'glow': '0 0 20px rgba(227, 30, 36, 0.3)',
+          },
+          animation: {
+            'pulse-dot': 'pulse-dot 2s infinite',
+            'slide-down': 'slideDown 0.4s ease-out',
+          },
+          keyframes: {
+            'pulse-dot': {
+              '0%, 100%': { transform: 'scale(1)', opacity: 1 },
+              '50%': { transform: 'scale(1.2)', opacity: 0.7 },
+            },
+            slideDown: {
+              from: { opacity: 0, transform: 'translateY(-10px)' },
+              to: { opacity: 1, transform: 'translateY(0)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-text-primary font-sans antialiased">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        <!-- Desktop links -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-0.5">Home</a>
+          <a href="services.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Services</a>
+          <a href="location.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Location</a>
+          <a href="contact.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Contact</a>
+        </div>
+        <!-- Right actions -->
+        <div class="flex items-center gap-3">
+          <div class="hidden sm:flex items-center gap-2 bg-primary/10 text-primary px-3 py-1.5 rounded-full animate-pulse-dot">
+            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            <span class="text-xs font-semibold">Open 24h</span>
+          </div>
+          <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Call">
+            <span class="material-symbols-outlined">call</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlkvWBbEuXs4qaPLhuJgo0ZRU_vFG3ZhHE8nrYEVSMDFz6etCEYwzzllmI-mdoA8HdU1yjv9C9o4B7EeewxVM77U6WDkTH-fg_iGNU1xRQ0-kDyCzSxpVXWp1gFTeV1rGD1kvU1C8yu5YohsNUJqDHyPSOFvnOkgHcNoVREVWTixWv-UMGOnErojtfww4h6GrPSD8e9B03Yod6BVhtZQAeduL2NexOQdw1DlMds9cHVF5ixlo5szwkFNu6EhC8d8sIQF0wBuvo1-7n');"></div>
+    <div class="absolute inset-0 bg-secondary/70 backdrop-blur-sm"></div>
+    <div class="relative z-10 text-center px-4 sm:px-6 max-w-4xl mx-auto">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+        Your One-Stop Superstore.<br/><span class="text-gold">Always Open.</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-200 max-w-2xl mx-auto mb-10">
+        Your one-stop superstore for all your daily needs. Experience premium convenience, day or night.
+      </p>
+      <a href="services.html" class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-8 py-4 rounded-full shadow-glow transition-all hover:scale-105">
+        Explore Services
+        <span class="material-symbols-outlined">arrow_forward</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Service Grid -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold text-secondary mb-4">Our Premium Services</h2>
+      <p class="text-lg text-text-secondary max-w-2xl mx-auto">Everything you need, organized for your convenience.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card 1: Supermarket -->
+      <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
+        <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9XtW7VoT4e_fK8_kmpvELoGubIvTCNM8g8RPmyTH50tl0-p_ihYZZoMu9ifB7KxM9_7hMv4FcW1CI90fIZgM01Rqn8T5HscTCrbDHI1P-2GEbSG1YNf5LMC4mHwC5MY49fLkC8dbPMqEbYK_LKJWdZTpTmopVjWV0gQ2IHvHcmr33JQR6nm8o0hIMBMGbLpFbE1tGKNlA5N3q0tJSul8-p1wi-1__JQ4kjROh5wzdUp_VHyuapU_qVvHkrFaZMzYiVCCryqXgtZE9" alt="Supermarket" />
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="material-symbols-outlined text-gold">shopping_cart</span>
+            <h3 class="text-xl font-semibold">Supermarket</h3>
+          </div>
+          <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Groceries, fresh produce, and everyday essentials.</p>
+        </div>
+      </a>
+      <!-- Card 2: Restaurant & Cafe -->
+      <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
+        <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxFjnb2l2dqHSgp8Ya1jxDwcT8ZXzeo4yBsVOcO9Yi_3k_gfc4t_vu6AbMfcopq6UHY6QM1gX6LEV21WuwemD-oz3Vmknizs6d2UUtUr31bm_VxPZ8Hzzna_DpJRK3qI4CKtSkLiwOaahyKzklQO5hmQoez49Og9ptnsGkLGex_fZ6Ezv6pp9vnL8O_Y7a3zqIffZEca_xCfmXxuBx2MR20cvfDIeJyoduvptpJLlDAXJfpP9gE-LnFCL1JQmLogOK_YYEiLk34ReF" alt="Restaurant" />
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="material-symbols-outlined text-gold">restaurant</span>
+            <h3 class="text-xl font-semibold">Restaurant &amp; Cafe</h3>
+          </div>
+          <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Gourmet meals and artisanal coffee 24/7.</p>
+        </div>
+      </a>
+      <!-- Card 3: Bakery & Shawarma -->
+      <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
+        <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgLgq_NLaIVdtSNUQ4J5-s_5OSreDF0ZtwoXxvqAio4E1m29Sk0mltDHu28K4unu9UyPf3jIBpCnS3dSNfplJ8v16S48BZD8RFlsw9mgJhOOp8s1sdfLzTGgNqtXxbuJ2yHoHJ3VU6n77bIX3Y_xlpfFxck7uXq-Q6-efhojEpdndyqBN_Wdfiws7m2heW2daQ-dzBRe7szXdIJ3GgZtEBekxEL0zq-xxBXqmziaZcccRYwIepR8UJF4djIfSVOZo7ClEhaRYiyaV4" alt="Bakery" />
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="material-symbols-outlined text-gold">bakery_dining</span>
+            <h3 class="text-xl font-semibold">Bakery &amp; Shawarma</h3>
+          </div>
+          <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Fresh pastries baked daily and hot grills.</p>
+        </div>
+      </a>
+      <!-- Card 4: Laundry -->
+      <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
+        <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8SSb3khcqx5_Qfy8EMGTvag09h7stl0u67Yc_8k86ze5nSxKhSPf2VB9ez8A_hUd4UtxwTe1upU2OiPpscCKu8yhnro50nk48ki6YjQwBpAhxTMTCQPgwrHftZMQ7TWmi81gkYvQXUUD3fDouWwMPmUWEGdjl0_5_xfVVUQx9NZ5cVddTll0K505hiwT87UBsSm8xrT94aRQriLpcHXVKPotDXWWJglDv0deuNpO5diOBEKarTFNBtU_nSG5SDAeTo2kdK21jz_L1" alt="Laundry" />
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="material-symbols-outlined text-gold">local_laundry_service</span>
+            <h3 class="text-xl font-semibold">Laundry/Cleaning</h3>
+          </div>
+          <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Premium garment care and dry cleaning.</p>
+        </div>
+      </a>
+      <!-- Card 5: Home Facilities (spans 2 cols on lg) -->
+      <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border lg:col-span-2">
+        <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyXGcC8BTixROll4mU32TNbE50Xz7DkkSAQWe9W8mcZcoBrX3BT8izsmP1q-xRd0f44n31EhiN4mUMBoygW1DuKGfgeSWfuPruMBqKWIbnjfqv2g5tXrMTk8UefU36xHUxts9k6DkQSGF02lIk7ntr5IdNYjfb8c9GCh2HiVnYwW1_VJq08wTvvdUyI8jzISf58PZQo0SyT5Q4LxeQt_cwCM-rglZHlNYED2tS10hOQzLTuDoyXGZi6BhaXuQRt9V0M5LdLEsfVdAT" alt="Home Facilities" />
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="material-symbols-outlined text-gold">home_repair_service</span>
+            <h3 class="text-xl font-semibold">Home Facilities</h3>
+          </div>
+          <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Everything you need to maintain and upgrade your living space.</p>
+        </div>
+      </a>
+      <!-- Card 6: Pharmaceuticals -->
+      <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
+        <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSTh5PP1Cd6kNyiiI9SEaqKbyu-617mnd-g-zvG8F_HtXwbgS7WoBqjbwoMu6qpvGyLhtA3cBHuJ0s6agDmAuji7vyuIa5lxUDTLKtDFLN9Y77mmqw3UYPFJ05SvnxMKdmkIZ4YyvUUzZOuQVlOU1aSGKJvpFmyjUhAEASfFB_hRra0HlHs5yHA3CJjvg6OcjmaXWjPmSEuOteGelJacupE6lCe1_PUDaWtll8RQRBYayeO2myDlP88xQ0iE7w8qo8MTLXGfKZE8Yh" alt="Pharmacy" />
+        <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="material-symbols-outlined text-gold">medical_services</span>
+            <h3 class="text-xl font-semibold">Pharmaceuticals</h3>
+          </div>
+          <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">24/7 access to essential medicines and health advice.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-secondary text-white/70 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <div class="text-2xl font-bold text-white/50 mb-2">Prixair</div>
+        <p class="text-sm">© 2024 Prixair Mall. T. Gudan Wada South, Minna, 920101, Niger. 0909 687 7777</p>
+      </div>
+      <div class="flex gap-6 text-sm">
+        <a href="#" class="hover:text-white transition-colors">Instagram @prixairminna</a>
+        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
