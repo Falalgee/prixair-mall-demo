@@ -45,22 +45,36 @@
 </head>
 <body class="bg-background text-text-primary font-sans antialiased">
 
-  <!-- Navbar (identical to index but with active state) -->
+  <!-- Navbar -->
   <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
-        <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Menu">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+          <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        </div>
+
         <div class="hidden md:flex items-center gap-8">
           <a href="index.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Home</a>
           <a href="services.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-0.5">Services</a>
           <a href="location.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Location</a>
           <a href="contact.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Contact</a>
         </div>
-        <div class="flex items-center gap-3">
-          <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors">
+
+        <div class="flex items-center gap-2">
+          <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Call">
             <span class="material-symbols-outlined">call</span>
           </button>
         </div>
+      </div>
+
+      <div id="mobile-menu" class="md:hidden hidden flex-col gap-2 pb-4">
+        <a href="index.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Home</a>
+        <a href="services.html" class="block px-4 py-2 text-sm font-semibold text-primary bg-primary/10 rounded-lg">Services</a>
+        <a href="location.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Location</a>
+        <a href="contact.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Contact</a>
       </div>
     </div>
   </nav>
@@ -74,10 +88,8 @@
     </div>
   </section>
 
-  <!-- Service Details -->
+  <!-- Service Details (same as previous services.html, just with new navbar) -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-32">
-
-    <!-- Each service: alternating layout, clean cards, great images -->
     <!-- Supermarket -->
     <div class="flex flex-col md:flex-row items-center gap-12">
       <div class="w-full md:w-1/2 overflow-hidden rounded-2xl shadow-card border border-border">
@@ -90,9 +102,7 @@
         </div>
         <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Premium Supermarket</h2>
         <p class="text-lg text-text-secondary leading-relaxed">Stocked with the freshest local produce and premium international brands. Our supermarket is designed for the discerning shopper who values quality and variety above all else, ensuring your pantry is never empty, day or night.</p>
-        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">
-          Explore Groceries
-        </button>
+        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">Explore Groceries</button>
       </div>
     </div>
 
@@ -108,9 +118,7 @@
         </div>
         <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Aurora Cafe &amp; Bistro</h2>
         <p class="text-lg text-text-secondary leading-relaxed">Experience culinary mastery in an atmosphere of refined luxury. Whether it's a quick artisan caffeine fix or a multi-course dinner, Aurora provides a 'Good Time' signature experience at any hour.</p>
-        <button class="inline-flex items-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">
-          View the Menu
-        </button>
+        <button class="inline-flex items-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">View the Menu</button>
       </div>
     </div>
 
@@ -126,9 +134,7 @@
         </div>
         <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Bakery &amp; Quick Bites</h2>
         <p class="text-lg text-text-secondary leading-relaxed">Satisfy your cravings with our legendary shawarmas and oven-fresh pastries. Our bakers work through the night to ensure that every bite is as warm and fresh as the morning sun.</p>
-        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">
-          Order Now
-        </button>
+        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">Order Now</button>
       </div>
     </div>
 
@@ -144,9 +150,7 @@
         </div>
         <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Laundry &amp; Cleaning</h2>
         <p class="text-lg text-text-secondary leading-relaxed">We treat your wardrobe with the same care you do. Our professional cleaning services offer express turnarounds and specialized treatment for delicate fabrics, ensuring you always look your best.</p>
-        <button class="inline-flex items-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">
-          Service Rates
-        </button>
+        <button class="inline-flex items-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">Service Rates</button>
       </div>
     </div>
 
@@ -162,9 +166,7 @@
         </div>
         <h2 class="text-3xl sm:text-4xl font-bold text-secondary">Home &amp; Hardware</h2>
         <p class="text-lg text-text-secondary leading-relaxed">From DIY enthusiasts to professional contractors, our hardware department provides top-tier tools and materials. Build your dream home with Prixair’s guaranteed quality.</p>
-        <button class="inline-flex items-center gap-2 bg-secondary hover:bg-secondary/90 text-white font-semibold px-6 py-3 rounded-full transition-colors">
-          Browse Hardware
-        </button>
+        <button class="inline-flex items-center gap-2 bg-secondary hover:bg-secondary/90 text-white font-semibold px-6 py-3 rounded-full transition-colors">Browse Hardware</button>
       </div>
     </div>
 
@@ -180,14 +182,11 @@
         </div>
         <h2 class="text-3xl sm:text-4xl font-bold text-secondary">24/7 Pharmacy</h2>
         <p class="text-lg text-text-secondary leading-relaxed">Reliability you can trust when it matters most. Our fully stocked pharmacy and professional consultants are available round-the-clock to provide medical supplies and expert health advice.</p>
-        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">
-          Find Medication
-        </button>
+        <button class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-full transition-colors shadow-glow">Find Medication</button>
       </div>
     </div>
   </main>
 
-  <!-- Footer -->
   <footer class="bg-secondary text-white/70 py-12 mt-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
       <div class="text-center md:text-left">
@@ -201,5 +200,13 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
 </body>
 </html>
