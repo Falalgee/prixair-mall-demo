@@ -3,16 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reputation Management | Prixair Mall</title>
+  <title>Contact | Prixair Mall</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Material Symbols for general icons -->
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 for brand icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             primary: '#E31E24',
+            'primary-dark': '#B01018',
             secondary: '#1A2C5B',
             surface: '#FFFFFF',
             background: '#F8F9FA',
@@ -27,15 +31,6 @@
             'card': '0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06)',
             'glow': '0 0 20px rgba(227, 30, 36, 0.3)',
           },
-          animation: {
-            'slide-down': 'slideDown 0.4s ease-out',
-          },
-          keyframes: {
-            slideDown: {
-              from: { opacity: 0, transform: 'translateY(-10px)' },
-              to: { opacity: 1, transform: 'translateY(0)' },
-            },
-          },
         },
       },
     }
@@ -43,7 +38,7 @@
 </head>
 <body class="bg-background text-text-primary font-sans antialiased">
 
-  <!-- Navbar -->
+  <!-- Navbar (exactly like other pages) -->
   <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
@@ -78,80 +73,89 @@
   </nav>
 
   <main class="pt-24 pb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="mb-12">
-      <h1 class="text-3xl sm:text-4xl font-bold text-secondary">Reputation Management</h1>
-      <p class="text-lg text-text-secondary mt-2">Review and respond to customer feedback to maintain our standard of excellence.</p>
+    <div class="mb-12 text-center">
+      <h1 class="text-3xl sm:text-4xl font-bold text-secondary">Get in Touch</h1>
+      <p class="text-lg text-text-secondary mt-2 max-w-2xl mx-auto">We’re always open. Reach us any way you prefer – phone, WhatsApp, email, or socials.</p>
     </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <div class="lg:col-span-1">
-        <div class="bg-surface rounded-2xl shadow-card border border-border p-6">
-          <div class="flex items-center gap-3 mb-4">
-            <img class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS1QSJ-_gGe89pkNnxOjyNWdYAZuuYAi9w9eOzUqw7N-BVqKFureb3VmL6wGz7kyLs4qfzFtLNvM1O6P-YBsnysPYkJKjfbwX8anG7HTc_CKhcPJxw7JtpfF6x03wulWCq_nL1dzGO5aGTEkp_oOAG1PYxTrNhz1wCOnow88opXbROYdSunheBQOPsH8qjpqfzgSKFj5EoGChmOJc6nixQLERCNqT6ZiI2O0zUX_vZEPehqI36brEqY8PUDyGEsAHCCPnWPySdsOZX" alt="User" />
-            <div>
-              <h3 class="font-semibold">Palestineh Mohammed</h3>
-              <p class="text-sm text-text-secondary">2 days ago</p>
-            </div>
-          </div>
-          <div class="flex text-gold mb-3">
-            <span class="material-symbols-outlined text-lg" style="font-variation-settings:'FILL' 1;">star</span>
-            <span class="material-symbols-outlined text-lg text-gray-300">star</span>
-            <span class="material-symbols-outlined text-lg text-gray-300">star</span>
-            <span class="material-symbols-outlined text-lg text-gray-300">star</span>
-            <span class="material-symbols-outlined text-lg text-gray-300">star</span>
-          </div>
-          <div class="bg-background rounded-xl p-4 mb-6">
-            <p class="text-text-primary">"Staff are mostly rude"</p>
-          </div>
-          <button id="respondToggle" onclick="toggleResponse()" class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3 rounded-full flex items-center justify-center gap-2 transition-colors shadow-glow">
-            <span class="material-symbols-outlined">reply</span> Respond
-          </button>
-        </div>
-      </div>
+    <!-- Contact Cards Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
 
-      <div class="lg:col-span-2" id="responseContainer" style="display: none;">
-        <div class="bg-surface rounded-2xl shadow-card border border-border p-8 animate-slide-down">
-          <div class="flex items-center justify-between mb-6">
-            <h2 class="text-xl font-semibold text-secondary flex items-center gap-2">
-              <span class="material-symbols-outlined text-primary">forum</span> Owner Response
-            </h2>
-            <span class="text-xs font-medium bg-secondary/10 text-secondary px-3 py-1 rounded-full">Draft</span>
-          </div>
-          <textarea class="w-full p-5 bg-background rounded-xl border border-border focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-colors text-text-primary resize-none" rows="5">We appreciate your feedback. At Prixair, we are committed to serving you better. Please reach out to our management directly so we can resolve this.</textarea>
-          <div class="flex justify-between items-center mt-6">
-            <div class="flex gap-2 text-text-secondary">
-              <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors"><span class="material-symbols-outlined">attach_file</span></button>
-              <button class="p-2 hover:bg-gray-100 rounded-lg transition-colors"><span class="material-symbols-outlined">library_books</span></button>
-            </div>
-            <div class="flex gap-3">
-              <button class="px-5 py-2.5 border border-border text-text-secondary rounded-full font-medium hover:border-text-secondary transition-colors">Save Draft</button>
-              <button class="px-6 py-2.5 bg-primary text-white rounded-full font-medium hover:bg-primary-dark transition-colors flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">send</span> Publish
-              </button>
-            </div>
-          </div>
+      <!-- Phone -->
+      <a href="tel:09096877777" class="group bg-surface rounded-2xl shadow-card border border-border p-6 flex items-center gap-4 hover:shadow-card-hover hover:border-primary/30 transition-all">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+          <i class="fa-solid fa-phone text-xl"></i>
         </div>
-      </div>
+        <div>
+          <p class="text-sm text-text-secondary">Phone</p>
+          <p class="font-semibold text-text-primary">0909 687 7777</p>
+        </div>
+      </a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/2349096877777" target="_blank" class="group bg-surface rounded-2xl shadow-card border border-border p-6 flex items-center gap-4 hover:shadow-card-hover hover:border-green-300 transition-all">
+        <div class="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center text-green-500 group-hover:bg-green-500 group-hover:text-white transition-colors">
+          <i class="fa-brands fa-whatsapp text-xl"></i>
+        </div>
+        <div>
+          <p class="text-sm text-text-secondary">WhatsApp</p>
+          <p class="font-semibold text-text-primary">Chat with us</p>
+        </div>
+      </a>
+
+      <!-- Email (Gmail) -->
+      <a href="mailto:prixairmall@gmail.com" class="group bg-surface rounded-2xl shadow-card border border-border p-6 flex items-center gap-4 hover:shadow-card-hover hover:border-red-300 transition-all">
+        <div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center text-red-500 group-hover:bg-red-500 group-hover:text-white transition-colors">
+          <i class="fa-solid fa-envelope text-xl"></i>
+        </div>
+        <div>
+          <p class="text-sm text-text-secondary">Email</p>
+          <p class="font-semibold text-text-primary">prixairmall@gmail.com</p>
+        </div>
+      </a>
+
+      <!-- TikTok -->
+      <a href="https://www.tiktok.com/@prixairminna" target="_blank" class="group bg-surface rounded-2xl shadow-card border border-border p-6 flex items-center gap-4 hover:shadow-card-hover hover:border-gray-400 transition-all">
+        <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-800 group-hover:bg-black group-hover:text-white transition-colors">
+          <i class="fa-brands fa-tiktok text-xl"></i>
+        </div>
+        <div>
+          <p class="text-sm text-text-secondary">TikTok</p>
+          <p class="font-semibold text-text-primary">@prixairminna</p>
+        </div>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/prixairminna" target="_blank" class="group bg-surface rounded-2xl shadow-card border border-border p-6 flex items-center gap-4 hover:shadow-card-hover hover:border-pink-300 transition-all">
+        <div class="w-12 h-12 rounded-full bg-pink-50 flex items-center justify-center text-pink-500 group-hover:bg-pink-500 group-hover:text-white transition-colors">
+          <i class="fa-brands fa-instagram text-xl"></i>
+        </div>
+        <div>
+          <p class="text-sm text-text-secondary">Instagram</p>
+          <p class="font-semibold text-text-primary">@prixairminna</p>
+        </div>
+      </a>
+
+      <!-- Visit Us (Location page link) -->
+      <a href="location.html" class="group bg-secondary rounded-2xl shadow-card p-6 flex items-center gap-4 hover:shadow-glow transition-all text-white">
+        <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl">location_on</span>
+        </div>
+        <div>
+          <p class="text-sm text-white/70">Visit Us</p>
+          <p class="font-semibold">T. Gudan Wada South, Minna</p>
+        </div>
+      </a>
+
     </div>
 
-    <div class="mt-24 max-w-2xl mx-auto text-center bg-secondary rounded-3xl p-10 sm:p-14 text-white relative overflow-hidden">
-      <div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-      <div class="relative z-10">
-        <span class="material-symbols-outlined text-5xl text-gold" style="font-variation-settings:'FILL' 1;">volunteer_activism</span>
-        <h3 class="text-2xl font-bold mt-4 mb-2">Your feedback matters to us</h3>
-        <p class="text-white/70 max-w-md mx-auto mb-8">Help us maintain the Always-On Excellence of the Prixair experience. How would you rate your recent interaction?</p>
-        <div class="flex justify-center gap-3" id="interactive-stars">
-          <span class="material-symbols-outlined text-4xl text-white/30 hover:text-gold transition-colors cursor-pointer">star</span>
-          <span class="material-symbols-outlined text-4xl text-white/30 hover:text-gold transition-colors cursor-pointer">star</span>
-          <span class="material-symbols-outlined text-4xl text-white/30 hover:text-gold transition-colors cursor-pointer">star</span>
-          <span class="material-symbols-outlined text-4xl text-white/30 hover:text-gold transition-colors cursor-pointer">star</span>
-          <span class="material-symbols-outlined text-4xl text-white/30 hover:text-gold transition-colors cursor-pointer">star</span>
-        </div>
-      </div>
+    <!-- #GOODTIME tagline -->
+    <div class="mt-20 text-center">
+      <span class="text-3xl font-bold text-secondary/20 italic tracking-widest">#GOODTIME</span>
     </div>
   </main>
 
-  <footer class="bg-secondary text-white/70 py-12 mt-20">
+  <footer class="bg-secondary text-white/70 py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
       <div class="text-center md:text-left">
         <div class="text-2xl font-bold text-white/50 mb-2">Prixair Mall</div>
@@ -165,36 +169,8 @@
     </div>
   </footer>
 
+  <!-- Mobile menu toggle script -->
   <script>
-    function toggleResponse() {
-      const container = document.getElementById('responseContainer');
-      if (container.style.display === 'none' || container.style.display === '') {
-        container.style.display = 'block';
-        container.classList.add('animate-slide-down');
-      } else {
-        container.style.display = 'none';
-        container.classList.remove('animate-slide-down');
-      }
-    }
-
-    const stars = document.querySelectorAll('#interactive-stars span');
-    stars.forEach((star, index) => {
-      star.addEventListener('mouseenter', () => {
-        for (let i = 0; i <= index; i++) {
-          stars[i].style.fontVariationSettings = "'FILL' 1";
-          stars[i].classList.add('text-gold');
-          stars[i].classList.remove('text-white/30');
-        }
-      });
-      star.addEventListener('mouseleave', () => {
-        stars.forEach(s => {
-          s.style.fontVariationSettings = "'FILL' 0";
-          s.classList.remove('text-gold');
-          s.classList.add('text-white/30');
-        });
-      });
-    });
-
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     menuBtn.addEventListener('click', () => {
