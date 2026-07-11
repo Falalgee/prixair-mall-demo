@@ -54,25 +54,36 @@
   <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
-        <!-- Logo -->
-        <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
-        <!-- Desktop links -->
+        <!-- Left: hamburger (mobile) + brand -->
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Menu">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+          <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        </div>
+
+        <!-- Desktop nav links -->
         <div class="hidden md:flex items-center gap-8">
           <a href="index.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-0.5">Home</a>
           <a href="services.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Services</a>
           <a href="location.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Location</a>
           <a href="contact.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Contact</a>
         </div>
-        <!-- Right actions -->
-        <div class="flex items-center gap-3">
-          <div class="hidden sm:flex items-center gap-2 bg-primary/10 text-primary px-3 py-1.5 rounded-full animate-pulse-dot">
-            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-            <span class="text-xs font-semibold">Open 24h</span>
-          </div>
+
+        <!-- Right: call button -->
+        <div class="flex items-center gap-2">
           <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Call">
             <span class="material-symbols-outlined">call</span>
           </button>
         </div>
+      </div>
+
+      <!-- Mobile menu (hidden by default) -->
+      <div id="mobile-menu" class="md:hidden hidden flex-col gap-2 pb-4">
+        <a href="index.html" class="block px-4 py-2 text-sm font-semibold text-primary bg-primary/10 rounded-lg">Home</a>
+        <a href="services.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Services</a>
+        <a href="location.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Location</a>
+        <a href="contact.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Contact</a>
       </div>
     </div>
   </nav>
@@ -114,6 +125,7 @@
           <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Groceries, fresh produce, and everyday essentials.</p>
         </div>
       </a>
+
       <!-- Card 2: Restaurant & Cafe -->
       <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
         <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxFjnb2l2dqHSgp8Ya1jxDwcT8ZXzeo4yBsVOcO9Yi_3k_gfc4t_vu6AbMfcopq6UHY6QM1gX6LEV21WuwemD-oz3Vmknizs6d2UUtUr31bm_VxPZ8Hzzna_DpJRK3qI4CKtSkLiwOaahyKzklQO5hmQoez49Og9ptnsGkLGex_fZ6Ezv6pp9vnL8O_Y7a3zqIffZEca_xCfmXxuBx2MR20cvfDIeJyoduvptpJLlDAXJfpP9gE-LnFCL1JQmLogOK_YYEiLk34ReF" alt="Restaurant" />
@@ -126,6 +138,7 @@
           <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Gourmet meals and artisanal coffee 24/7.</p>
         </div>
       </a>
+
       <!-- Card 3: Bakery & Shawarma -->
       <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
         <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgLgq_NLaIVdtSNUQ4J5-s_5OSreDF0ZtwoXxvqAio4E1m29Sk0mltDHu28K4unu9UyPf3jIBpCnS3dSNfplJ8v16S48BZD8RFlsw9mgJhOOp8s1sdfLzTGgNqtXxbuJ2yHoHJ3VU6n77bIX3Y_xlpfFxck7uXq-Q6-efhojEpdndyqBN_Wdfiws7m2heW2daQ-dzBRe7szXdIJ3GgZtEBekxEL0zq-xxBXqmziaZcccRYwIepR8UJF4djIfSVOZo7ClEhaRYiyaV4" alt="Bakery" />
@@ -138,7 +151,8 @@
           <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Fresh pastries baked daily and hot grills.</p>
         </div>
       </a>
-      <!-- Card 4: Laundry -->
+
+      <!-- Card 4: Laundry/Cleaning -->
       <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
         <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8SSb3khcqx5_Qfy8EMGTvag09h7stl0u67Yc_8k86ze5nSxKhSPf2VB9ez8A_hUd4UtxwTe1upU2OiPpscCKu8yhnro50nk48ki6YjQwBpAhxTMTCQPgwrHftZMQ7TWmi81gkYvQXUUD3fDouWwMPmUWEGdjl0_5_xfVVUQx9NZ5cVddTll0K505hiwT87UBsSm8xrT94aRQriLpcHXVKPotDXWWJglDv0deuNpO5diOBEKarTFNBtU_nSG5SDAeTo2kdK21jz_L1" alt="Laundry" />
         <div class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent"></div>
@@ -150,6 +164,7 @@
           <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Premium garment care and dry cleaning.</p>
         </div>
       </a>
+
       <!-- Card 5: Home Facilities (spans 2 cols on lg) -->
       <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border lg:col-span-2">
         <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyXGcC8BTixROll4mU32TNbE50Xz7DkkSAQWe9W8mcZcoBrX3BT8izsmP1q-xRd0f44n31EhiN4mUMBoygW1DuKGfgeSWfuPruMBqKWIbnjfqv2g5tXrMTk8UefU36xHUxts9k6DkQSGF02lIk7ntr5IdNYjfb8c9GCh2HiVnYwW1_VJq08wTvvdUyI8jzISf58PZQo0SyT5Q4LxeQt_cwCM-rglZHlNYED2tS10hOQzLTuDoyXGZi6BhaXuQRt9V0M5LdLEsfVdAT" alt="Home Facilities" />
@@ -162,6 +177,7 @@
           <p class="text-sm text-gray-300 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">Everything you need to maintain and upgrade your living space.</p>
         </div>
       </a>
+
       <!-- Card 6: Pharmaceuticals -->
       <a href="services.html" class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover transition-all duration-300 border border-border">
         <img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSTh5PP1Cd6kNyiiI9SEaqKbyu-617mnd-g-zvG8F_HtXwbgS7WoBqjbwoMu6qpvGyLhtA3cBHuJ0s6agDmAuji7vyuIa5lxUDTLKtDFLN9Y77mmqw3UYPFJ05SvnxMKdmkIZ4YyvUUzZOuQVlOU1aSGKJvpFmyjUhAEASfFB_hRra0HlHs5yHA3CJjvg6OcjmaXWjPmSEuOteGelJacupE6lCe1_PUDaWtll8RQRBYayeO2myDlP88xQ0iE7w8qo8MTLXGfKZE8Yh" alt="Pharmacy" />
@@ -191,5 +207,14 @@
       </div>
     </div>
   </footer>
+
+  <!-- Mobile menu toggle script -->
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
 </body>
 </html>
