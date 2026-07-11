@@ -25,7 +25,6 @@
           borderRadius: { '2xl': '1rem', '3xl': '1.5rem' },
           boxShadow: {
             'card': '0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06)',
-            'card-hover': '0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02)',
             'glow': '0 0 20px rgba(227, 30, 36, 0.3)',
           },
           animation: {
@@ -48,16 +47,32 @@
   <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
-        <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Menu">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+          <a href="index.html" class="text-2xl font-bold text-secondary tracking-tight">Prixair Mall</a>
+        </div>
+
         <div class="hidden md:flex items-center gap-8">
           <a href="index.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Home</a>
           <a href="services.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Services</a>
           <a href="location.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-0.5">Location</a>
           <a href="contact.html" class="text-sm font-medium text-text-secondary hover:text-primary transition-colors">Contact</a>
         </div>
-        <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors">
-          <span class="material-symbols-outlined">call</span>
-        </button>
+
+        <div class="flex items-center gap-2">
+          <button onclick="alert('Connecting to 0909 687 7777...')" class="p-2 rounded-full text-text-secondary hover:text-primary hover:bg-gray-100 transition-colors" aria-label="Call">
+            <span class="material-symbols-outlined">call</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="md:hidden hidden flex-col gap-2 pb-4">
+        <a href="index.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Home</a>
+        <a href="services.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Services</a>
+        <a href="location.html" class="block px-4 py-2 text-sm font-semibold text-primary bg-primary/10 rounded-lg">Location</a>
+        <a href="contact.html" class="block px-4 py-2 text-sm font-medium text-text-secondary hover:text-primary hover:bg-gray-50 rounded-lg transition-colors">Contact</a>
       </div>
     </div>
   </nav>
@@ -69,12 +84,10 @@
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <!-- Map (spans 2 cols) -->
       <div class="lg:col-span-2 rounded-2xl overflow-hidden shadow-card border border-border h-[400px]">
         <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCfY8woUh-JRAZtlA_QsVdKqr-iHPf5J8qLO6fy9ejs6-oD4xFX0QPrrvFqRHkCE5M3lC0CnsbuYOSeG1thiQFAiwg11IMIibEh4W-fsDMV26UC6onbjZu6k1TeD6zxuQvy8-QHDszWQq4UHdHdkmgHhX7OTePPDGcBP-RZ1Yx2j6oZyvDiJNHRrdDa0-XqydfSEsOgtvCNbOkzWiIA3HLcEA5qFGL1YshTyoDuJiz5_x1e8GrX1jxRQ_q_PMmHwf73PRE3oLSzzOO" alt="Map" />
       </div>
 
-      <!-- Clock card -->
       <div class="bg-primary rounded-2xl p-8 text-white flex flex-col justify-center items-center text-center shadow-glow">
         <div class="flex items-center gap-2 bg-white/20 px-4 py-1.5 rounded-full text-sm font-semibold mb-6 animate-pulse-dot">
           <span class="w-2.5 h-2.5 rounded-full bg-white"></span> Always Open
@@ -87,7 +100,6 @@
         </div>
       </div>
 
-      <!-- Address & Call Card -->
       <div class="bg-secondary rounded-2xl p-8 text-white flex flex-col justify-between shadow-card">
         <div class="space-y-6">
           <div>
@@ -104,7 +116,6 @@
         </button>
       </div>
 
-      <!-- Action buttons -->
       <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
         <button class="flex items-center justify-center gap-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-semibold py-4 px-6 rounded-full transition-colors">
           <span class="material-symbols-outlined">directions</span> Get Directions
@@ -140,6 +151,12 @@
     }
     setInterval(updateClock, 1000);
     updateClock();
+
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
   </script>
 </body>
 </html>
